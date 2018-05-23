@@ -1,3 +1,8 @@
+# 0.0.4
+灵活的单个规则开关控制
+
+Flexible single-rule switch control
+
 # 0.0.3
 修复新安装插件时，读取本地数据出错导致的插件初始化问题
 
