@@ -1,3 +1,8 @@
+# 0.0.5
+优化 UI 界面，修复一个会导致插件 popup 异常显示的 bug
+
+Improve UI experience and fix a chrome bug with hack.
+
 # 0.0.4
 灵活的单个规则开关控制
 
